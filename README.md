@@ -73,3 +73,11 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+## Portfolio Inspirations
+
+- [Brittany Chiang](https://brittanychiang.com/)
+- [Lynn Fisher](https://lynnandtonic.com/)
+- [Adam Wathan](https://adamwathan.me/)
+- [Abhijith](https://abhidev-portfolio.webflow.io/)
+- [Matt Farley](https://mattfarley.ca/)
